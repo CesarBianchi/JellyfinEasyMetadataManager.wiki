@@ -12,6 +12,4 @@ JEMM is a powerful, user-friendly tool that simplifies metadata management for J
 - Integrate external metadata sources
 - Customize metadata fields and artwork
 
-Whether you're a casual user or a Jellyfin power admin, JEMM helps you keep your media collection clean, consistent, and beautifully organized.
-
 **You can access the JEMM User Manual [clicking here](https://cesarbianchi.github.io/JellyfinEasyMetadataManager/)**
